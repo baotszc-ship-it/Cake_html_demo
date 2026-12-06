@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 請將下方網址替換為你的 Vercel 自訂網址
+Sitemap: https://www.sitongpatisserie.hk/sitemap.xml
